@@ -279,7 +279,7 @@ int cUpdate::initDb()
                (select scrseriesepisode from epg2vdr.events where (scrseriesepisode > 0) and (scrseriesid = SeriesID)
                 union all
                 select episode_id as scrseriesepisode from epg2vdr.recordinglist
-                where (episode_id > 0) and (series_id = SeriesID) and (uuid = VDRUUID)) A */
+                where (episode_id > 0) and (series_id = SeriesID) and (uuid = VDRUUID or owner = '')) A */
 
     fillTempEpisodeTable = new cDbStatement(connection);
     fillTempEpisodeTable->build("insert into %s select distinct A.%s as %s from ",
@@ -300,7 +300,8 @@ int cUpdate::initDb()
     fillTempEpisodeTable->bind(&recSeriesid, cDBS::bndIn | cDBS::bndSet);
     fillTempEpisodeTable->build(") and (");
     fillTempEpisodeTable->bind(&vdr_uuid, cDBS::bndIn | cDBS::bndSet);
-    fillTempEpisodeTable->build(")) A");
+    fillTempEpisodeTable->build(" or %s = '')) A",
+                                tRecordingList->getField("OWNER")->getDbName());
     status += fillTempEpisodeTable->prepare();
 
     // get all used series (events/recordings), last_update of used episodes and max(scrsp) of all events
@@ -311,7 +312,7 @@ int cUpdate::initDb()
                            (select scrseriesid as series_id, scrseriesepisode as episode_id, scrsp from epg2vdr.events where (scrseriesid>0)
                             union all
                             select series_id, episode_id, scrsp from epg2vdr.recordings
-                            where (uuid = "4E231345-9219-4FEC-8666-09C60D536E68") and (series_id > 0)) E group by series_id,episode_id) C
+                            where (uuid = "4E231345-9219-4FEC-8666-09C60D536E68" or owner = '') and (series_id > 0)) E group by series_id,episode_id) C
                 left join epg2vdr.series_episode D
                 on (C.episode_id = D.episode_id and C.episode_id>0)
                 group by C.series_id) B
@@ -361,7 +362,8 @@ int cUpdate::initDb()
                                 tEvents->getField("SCRSP")->getDbName(),
                                 tRecordingList->TableName());
     selectReadSeriesInit->bind(&vdr_uuid, cDBS::bndIn | cDBS::bndSet);
-    selectReadSeriesInit->build(") and (%s > 0)",
+    selectReadSeriesInit->build(" or %s = '') and (%s > 0)",
+                                tRecordingList->getField("OWNER")->getDbName(),
                                 tRecordingList->getField("SCRSERIESID")->getDbName());
     selectReadSeriesInit->build(") E group by %s,%s) C ",
                                 tSeries->getField("SERIESID")->getDbName(),
@@ -387,7 +389,7 @@ int cUpdate::initDb()
                            (select scrseriesid as series_id, scrseriesepisode as episode_id, scrsp from epg2vdr.events where (scrseriesid>0) and (scrsp>LASTSCRSP)
                             union all
                             select series_id, episode_id, scrsp from epg2vdr.recordings
-                            where (uuid = "4E231345-9219-4FEC-8666-09C60D536E68") and (series_id > 0) and (scrsp>LASTSCRSP)) E group by series_id,episode_id) C
+                            where (uuid = "4E231345-9219-4FEC-8666-09C60D536E68" or owner = '') and (series_id > 0) and (scrsp>LASTSCRSP)) E group by series_id,episode_id) C
                 left join epg2vdr.series_episode D
                 on (C.episode_id = D.episode_id and C.episode_id>0)
                 group by C.series_id) B
@@ -438,7 +440,8 @@ int cUpdate::initDb()
                                      tEvents->getField("SCRSP")->getDbName(),
                                      tRecordingList->TableName());
     selectReadSeriesLastScrsp->bind(&vdr_uuid, cDBS::bndIn | cDBS::bndSet);
-    selectReadSeriesLastScrsp->build(") and (%s > 0) and (",
+    selectReadSeriesLastScrsp->build(" or %s = '') and (%s > 0) and (",
+                                     tRecordingList->getField("OWNER")->getDbName(),
                                      tRecordingList->getField("SCRSERIESID")->getDbName());
     selectReadSeriesLastScrsp->bindCmp(0, &event_scrsp, ">");
     selectReadSeriesLastScrsp->build(")) E group by %s,%s) C ",
