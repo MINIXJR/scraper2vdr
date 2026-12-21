@@ -1,0 +1,12 @@
+vdr-plugin-scraper2vdr (0.1.7.git20150222.2105-0frodo0~trusty) trusty; urgency=low
+
+  * 2fd81b2: changed log levels
+
+ -- Frodo <frodo.vdr@gmx.net>  Sun, 22 Feb 2015 22:06:02 +0100
+
+vdr-plugin-scraper2vdr (0.1.7.git20150222.2105-0frodo0~precise) precise; urgency=low
+
+  * 2fd81b2: changed log levels
+
+ -- Frodo <frodo.vdr@gmx.net>  Sun, 22 Feb 2015 22:05:50 +0100
+

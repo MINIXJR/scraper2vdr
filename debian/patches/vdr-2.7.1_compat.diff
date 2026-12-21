@@ -1,0 +1,28 @@
+Index: vdr-plugin-scraper2vdr-1.1.2/scrapmanager.c
+===================================================================
+--- vdr-plugin-scraper2vdr-1.1.2.orig/scrapmanager.c	2023-03-21 07:56:19.000000000 +0100
++++ vdr-plugin-scraper2vdr-1.1.2/scrapmanager.c	2024-09-10 12:45:25.807663895 +0200
+@@ -441,7 +441,11 @@
+ 				const cSchedule *schedule = schedules->GetSchedule(cID);
+ 
+ 				if (schedule)
++#if defined (APIVERSNUM) && (APIVERSNUM > 20501)
++					event = schedule->GetEventById(key.eventId);
++#else
+ 					event = schedule->GetEvent(key.eventId);
++#endif
+ 			}
+ 
+ 			if (event)
+@@ -497,7 +501,11 @@
+ 				const cSchedule *schedule = schedules->GetSchedule(cID);
+ 
+ 				if (schedule)
++#if defined (APIVERSNUM) && (APIVERSNUM > 20501)
++					event = schedule->GetEventById(key.eventId);
++#else
+ 					event = schedule->GetEvent(key.eventId);
++#endif
+ 			}
+ 
+ 			if (event)

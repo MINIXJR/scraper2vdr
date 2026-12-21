@@ -1,0 +1,775 @@
+vdr-plugin-scraper2vdr (3:1.1.5-0yavdr0~noble) noble; urgency=medium
+
+  * new upstream version
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Sun, 20 Dec 2026 11:20:27 +0100
+
+vdr-plugin-scraper2vdr (3:1.1.4-0yavdr0~noble) noble; urgency=medium
+
+  * new upstream version
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Tue, 17 Nov 2026 22:46:54 +0100
+
+vdr-plugin-scraper2vdr (3:1.1.3-0yavdr12~noble) noble; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Thu, 08 Oct 2026 13:03:05 +0200
+
+vdr-plugin-scraper2vdr (3:1.1.3-0yavdr11~noble) noble; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Sun, 27 Sep 2026 15:35:11 +0200
+
+vdr-plugin-scraper2vdr (3:1.1.3-0yavdr10~noble) noble; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Fri, 28 Aug 2026 13:14:26 +0200
+
+vdr-plugin-scraper2vdr (3:1.1.3-0yavdr9~noble) noble; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Tue, 02 Jun 2026 00:35:56 +0200
+
+vdr-plugin-scraper2vdr (3:1.1.3-0yavdr8~noble) noble; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Sat, 21 Mar 2026 17:08:49 +0100
+
+vdr-plugin-scraper2vdr (3:1.1.3-0yavdr7~noble) noble; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Sun, 08 Feb 2026 01:41:19 +0100
+
+vdr-plugin-scraper2vdr (3:1.1.3-0yavdr6~noble) noble; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Sat, 07 Feb 2026 16:12:44 +0100
+
+vdr-plugin-scraper2vdr (3:1.1.3-0yavdr5~noble) noble; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Thu, 22 Jan 2026 23:11:53 +0100
+
+vdr-plugin-scraper2vdr (3:1.1.3-0yavdr4~noble) noble; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Fri, 25 Jul 2025 00:37:50 +0200
+
+vdr-plugin-scraper2vdr (3:1.1.3-0yavdr3~noble) noble; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Sat, 21 Jun 2025 19:38:45 +0200
+
+vdr-plugin-scraper2vdr (3:1.1.3-0yavdr2~noble) noble; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Thu, 17 Apr 2025 22:57:57 +0200
+
+vdr-plugin-scraper2vdr (3:1.1.3-0yavdr1~noble) noble; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Wed, 26 Feb 2025 16:44:11 +0100
+
+vdr-plugin-scraper2vdr (3:1.1.3-0yavdr0~noble) noble; urgency=medium
+
+  * new upstream version 
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Fri, 14 Feb 2025 20:32:27 +0100
+
+vdr-plugin-scraper2vdr (3:1.1.2-1yavdr5~noble) noble; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Fri, 01 Nov 2024 20:01:45 +0100
+
+vdr-plugin-scraper2vdr (3:1.1.2-1yavdr4~jammy) jammy; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Thu, 31 Oct 2024 09:04:06 +0100
+
+vdr-plugin-scraper2vdr (3:1.1.2-1yavdr3~noble) noble; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Sat, 12 Oct 2024 22:26:24 +0200
+
+vdr-plugin-scraper2vdr (3:1.1.2-1yavdr2~noble) noble; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Sun, 06 Oct 2024 20:56:22 +0200
+
+vdr-plugin-scraper2vdr (3:1.1.2-1yavdr1~noble) noble; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Fri, 27 Sep 2024 17:55:10 +0200
+
+vdr-plugin-scraper2vdr (3:1.1.2-1yavdr0~noble) noble; urgency=medium
+
+  * add patch for VDR 2.7.1 compatibility 
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Tue, 10 Sep 2024 12:45:31 +0200
+
+vdr-plugin-scraper2vdr (3:1.1.2-0yavdr5~noble) noble; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Mon, 09 Sep 2024 17:19:31 +0200
+
+vdr-plugin-scraper2vdr (3:1.1.2-0yavdr4~noble) noble; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Mon, 15 Jul 2024 20:31:06 +0200
+
+vdr-plugin-scraper2vdr (3:1.1.2-0yavdr3~noble) noble; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Fri, 26 Apr 2024 07:21:43 +0200
+
+vdr-plugin-scraper2vdr (3:1.1.2-0yavdr2~noble) noble; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Thu, 25 Apr 2024 22:05:20 +0200
+
+vdr-plugin-scraper2vdr (3:1.1.2-0yavdr1~noble) noble; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Tue, 02 Apr 2024 16:23:00 +0200
+
+vdr-plugin-scraper2vdr (3:1.1.2-0yavdr0~noble) noble; urgency=medium
+
+  * new upstream version
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Mon, 18 Mar 2024 09:45:54 +0100
+
+vdr-plugin-scraper2vdr (3:1.1.1-0yavdr3~noble) noble; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Fri, 26 Jan 2024 12:34:37 +0000
+
+vdr-plugin-scraper2vdr (3:1.1.1-0yavdr2~jammy) jammy; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Mon, 01 Jan 2024 08:20:45 +0000
+
+vdr-plugin-scraper2vdr (3:1.1.1-0yavdr1~jammy) jammy; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Sat, 18 Feb 2023 15:18:45 +0000
+
+vdr-plugin-scraper2vdr (3:1.1.1-0yavdr0~jammy) jammy; urgency=medium
+
+  * new upstream version
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Fri, 17 Feb 2023 16:55:49 +0000
+
+vdr-plugin-scraper2vdr (3:1.1.0-0yavdr0~jammy) jammy; urgency=medium
+
+  * new upstream version
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Sat, 28 Jan 2023 09:05:01 +0000
+
+vdr-plugin-scraper2vdr (3:1.0.12+git20230121-11-43cbdd2-0yavdr0~jammy) jammy; urgency=medium
+
+  * new upstream snapshot 
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Sun, 22 Jan 2023 10:36:15 +0000
+
+vdr-plugin-scraper2vdr (3:1.0.12-1yavdr2~jammy) jammy; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Sat, 19 Nov 2022 23:30:04 +0000
+
+vdr-plugin-scraper2vdr (3:1.0.12-1yavdr1~jammy) jammy; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Sun, 17 Apr 2022 08:39:39 +0000
+
+vdr-plugin-scraper2vdr (3:1.0.12-1yavdr0~jammy) jammy; urgency=medium
+
+  * fix build dependencies 
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Sat, 19 Feb 2022 18:39:35 +0000
+
+vdr-plugin-scraper2vdr (3:1.0.12-0yavdr2~jammy) jammy; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Sat, 19 Feb 2022 14:08:48 +0000
+
+vdr-plugin-scraper2vdr (3:1.0.12-0yavdr1~focal) focal; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Wed, 02 Feb 2022 16:20:55 +0100
+
+vdr-plugin-scraper2vdr (3:1.0.12-0yavdr0~focal) focal; urgency=medium
+
+  * new upstream version 
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Tue, 04 Jan 2022 16:11:08 +0100
+
+vdr-plugin-scraper2vdr (3:1.0.11-1yavdr5~focal) focal; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Fri, 14 May 2021 11:48:48 +0200
+
+vdr-plugin-scraper2vdr (3:1.0.11-1yavdr5~focal) focal; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Wed, 21 Apr 2021 20:18:45 +0200
+
+vdr-plugin-scraper2vdr (3:1.0.11-1yavdr4~focal) focal; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Sat, 13 Feb 2021 00:06:48 +0100
+
+vdr-plugin-scraper2vdr (3:1.0.11-1yavdr4~focal) focal; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Sun, 27 Dec 2020 20:48:31 +0100
+
+vdr-plugin-scraper2vdr (3:1.0.11-1yavdr3~focal) focal; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Tue, 20 Oct 2020 17:35:05 +0200
+
+vdr-plugin-scraper2vdr (3:1.0.11-1yavdr2~focal) focal; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Tue, 04 Aug 2020 09:44:19 +0200
+
+vdr-plugin-scraper2vdr (3:1.0.11-1yavdr1~focal) focal; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Thu, 30 Apr 2020 13:03:24 +0200
+
+vdr-plugin-scraper2vdr (3:1.0.11-1yavdr0~focal) focal; urgency=medium
+
+  * add libmariadbclient-dev-compat build-dependency 
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Thu, 28 Nov 2019 00:25:35 +0100
+
+vdr-plugin-scraper2vdr (3:1.0.11-0yavdr6~focal) focal; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Thu, 28 Nov 2019 00:11:45 +0100
+
+vdr-plugin-scraper2vdr (3:1.0.11-0yavdr5~bionic) bionic; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Mon, 17 Jun 2019 16:50:41 +0200
+
+vdr-plugin-scraper2vdr (3:1.0.11-0yavdr4~bionic) bionic; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Wed, 29 May 2019 09:52:13 +0200
+
+vdr-plugin-scraper2vdr (3:1.0.11-0yavdr3~bionic) bionic; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Wed, 20 Mar 2019 12:58:15 +0100
+
+vdr-plugin-scraper2vdr (3:1.0.11-0yavdr2~bionic) bionic; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Sat, 16 Mar 2019 10:51:48 +0100
+
+vdr-plugin-scraper2vdr (3:1.0.11-0yavdr1~bionic) bionic; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Mon, 11 Mar 2019 14:51:00 +0100
+
+vdr-plugin-scraper2vdr (3:1.0.11-0yavdr0~bionic) bionic; urgency=medium
+
+  * new upstream version
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Wed, 30 Jan 2019 20:06:43 +0100
+
+vdr-plugin-scraper2vdr (3:1.0.10-0yavdr0~bionic) bionic; urgency=medium
+
+  * new upstream version
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Sun, 13 Jan 2019 10:21:51 +0100
+
+vdr-plugin-scraper2vdr (3:1.0.9-1yavdr6~bionic) bionic; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Sun, 15 Apr 2018 14:12:36 +0000
+
+vdr-plugin-scraper2vdr (3:1.0.9-1yavdr5~bionic) bionic; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Sun, 15 Apr 2018 13:17:53 +0000
+
+vdr-plugin-scraper2vdr (3:1.0.9-1yavdr4~bionic) bionic; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Sun, 15 Apr 2018 12:44:18 +0000
+
+vdr-plugin-scraper2vdr (3:1.0.9-1yavdr3~bionic) bionic; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Sat, 14 Apr 2018 15:31:03 +0000
+
+vdr-plugin-scraper2vdr (3:1.0.9-1yavdr2~bionic) bionic; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Mon, 09 Apr 2018 06:46:24 +0000
+
+vdr-plugin-scraper2vdr (3:1.0.9-1yavdr1~bionic) bionic; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Tue, 03 Apr 2018 09:20:36 +0000
+
+vdr-plugin-scraper2vdr (3:1.0.9-1yavdr0~bionic) bionic; urgency=medium
+
+  * update build dependencies to libmariadbclient-dev and libcurl-openssl-dev
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Tue, 27 Mar 2018 12:35:52 +0000
+
+vdr-plugin-scraper2vdr (3:1.0.9-0yavdr1~bionic) bionic; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Mon, 19 Mar 2018 07:41:05 +0000
+
+vdr-plugin-scraper2vdr (3:1.0.9-0yavdr0~bionic) bionic; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Sun, 18 Mar 2018 16:56:37 +0000
+
+vdr-plugin-scraper2vdr (3:1.0.9-0yavdr0~bionic) bionic; urgency=medium
+
+  * new upstream version
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Fri, 12 Jan 2018 10:28:54 +0100
+
+vdr-plugin-scraper2vdr (3:1.0.8-0yavdr0~xenial) xenial; urgency=medium
+
+  * new upstream version
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Wed, 27 Dec 2017 08:57:51 +0100
+
+vdr-plugin-scraper2vdr (3:1.0.7-0yavdr0~xenial) xenial; urgency=medium
+
+  * new upstream release
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Fri, 22 Dec 2017 11:09:35 +0100
+
+vdr-plugin-scraper2vdr (3:1.0.5-0yavdr2~xenial) xenial; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Fri, 30 Jun 2017 19:13:14 +0200
+
+vdr-plugin-scraper2vdr (3:1.0.5-0yavdr1~xenial) xenial; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Mon, 12 Jun 2017 11:46:18 +0200
+
+vdr-plugin-scraper2vdr (3:1.0.5-0yavdr0~xenial) xenial; urgency=medium
+
+  * new upstream release
+    - add vdr 2.3.7 compatibility
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Sun, 11 Jun 2017 22:25:34 +0200
+
+vdr-plugin-scraper2vdr (3:1.0.4-0yavdr2~xenial) xenial; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Tue, 06 Jun 2017 11:53:23 +0200
+
+vdr-plugin-scraper2vdr (3:1.0.4-0yavdr1~xenial) xenial; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Sun, 04 Jun 2017 13:40:29 +0200
+
+vdr-plugin-scraper2vdr (3:1.0.4-0yavdr0~xenial) xenial; urgency=medium
+
+  * new upstream version
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Fri, 02 Jun 2017 21:29:58 +0200
+
+vdr-plugin-scraper2vdr (3:1.0.2-0yavdr6~xenial) xenial; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Mon, 08 May 2017 10:06:46 +0200
+
+vdr-plugin-scraper2vdr (3:1.0.2-0yavdr5~xenial) xenial; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Mon, 01 May 2017 08:38:36 +0200
+
+vdr-plugin-scraper2vdr (3:1.0.2-0yavdr4~xenial) xenial; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Sun, 30 Apr 2017 19:50:52 +0200
+
+vdr-plugin-scraper2vdr (3:1.0.2-0yavdr4~xenial) xenial; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Fri, 14 Apr 2017 11:06:18 +0200
+
+vdr-plugin-scraper2vdr (3:1.0.2-0yavdr3~xenial) xenial; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Fri, 31 Mar 2017 12:30:27 +0200
+
+vdr-plugin-scraper2vdr (3:1.0.2-0yavdr2~xenial) xenial; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Thu, 30 Mar 2017 15:58:51 +0200
+
+vdr-plugin-scraper2vdr (3:1.0.2-0yavdr1~xenial) xenial; urgency=medium
+
+  * rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Thu, 30 Mar 2017 00:39:16 +0200
+
+vdr-plugin-scraper2vdr (3:1.0.2-0yavdr0~xenial) xenial; urgency=medium
+
+  * new upstreamversion
+    - fix timing of retry loop
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Wed, 05 Oct 2016 17:42:55 +0200
+
+vdr-plugin-scraper2vdr (3:1.0.1-0yavdr0~xenial) xenial; urgency=medium
+
+  * new upstream version
+    - added support for long eventids for tvsp (merged dev into master)
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Fri, 26 Aug 2016 09:12:47 +0200
+
+vdr-plugin-scraper2vdr (3:1.0.0-0yavdr0~xenial) xenial; urgency=medium
+
+  * rebuild for xenial
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Mon, 04 Jul 2016 14:44:05 +0200
+
+vdr-plugin-scraper2vdr (3:1.0.0-0yavdr0~trusty) trusty; urgency=medium
+
+  * new upstream version (merge of http branch)
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Mon, 04 Jul 2016 14:32:32 +0200
+
+vdr-plugin-scraper2vdr (3:0.1.25-0yavdr1~xenial) xenial; urgency=medium
+
+  * rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Sun, 29 May 2016 23:12:11 +0200
+
+vdr-plugin-scraper2vdr (3:0.1.25-0yavdr0~xenial) xenial; urgency=medium
+
+  * new upstream snapshot
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Sat, 21 May 2016 10:14:30 +0200
+
+vdr-plugin-scraper2vdr (3:0.1.20-1-g47400f0+http-0frodo0~trusty) trusty; urgency=medium
+
+  * new upstream snapshot
+  * 47400f0: changed log level for field filter to 2
+
+ -- Frodo <frodo.vdr@gmx.net>  Fri, 15 Apr 2016 06:20:39 +0200
+
+vdr-plugin-scraper2vdr (3:0.1.20+http-2frodo0~trusty) trusty; urgency=medium
+
+  * new upstream snapshot
+  * 80528db: changed removed scrapinfo file support, using info.epg2vdr
+    via epg2vdr plugin instead
+
+ -- Frodo <frodo.vdr@gmx.net>  Sun, 27 Mar 2016 19:01:27 +0200
+
+vdr-plugin-scraper2vdr (0.1.20+http-1frodo0~trusty) trusty; urgency=medium
+
+  * new upstream snapshot
+  * 80528db: changed removed scrapinfo file support, using info.epg2vdr
+    via epg2vdr plugin instead
+
+ -- Frodo <frodo.vdr@gmx.net>  Thu, 24 Mar 2016 18:55:13 +0100
+
+vdr-plugin-scraper2vdr (0.1.20-0frodo0~trusty) trusty; urgency=medium
+
+  * new upstream snapshot
+  * 80528db: changed removed scrapinfo file support, using info.epg2vdr
+    via epg2vdr plugin instead
+
+ -- Frodo <frodo.vdr@gmx.net>  Thu, 24 Mar 2016 18:22:59 +0100
+
+vdr-plugin-scraper2vdr (0.1.14+git20151130+http-0yavdr1~trusty) trusty; urgency=medium
+
+  * rebuild for new vdr abi
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Wed, 23 Dec 2015 17:14:42 +0100
+
+vdr-plugin-scraper2vdr (0.1.14+git20151130+http-0yavdr0~trusty) trusty; urgency=medium
+
+  * 1st build from http branch
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Sun, 20 Dec 2015 18:02:39 +0100
+
+vdr-plugin-scraper2vdr (0.1.14+git20151020-0yavdr0~trusty) trusty; urgency=medium
+
+  * new upstream snapshot
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Wed, 02 Dec 2015 10:36:00 +0100
+
+vdr-plugin-scraper2vdr (0.1.14-0yavdr0~trusty) trusty; urgency=medium
+
+  * new upstream version:
+    - vdr 2.3.1 compatibility
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Mon, 12 Oct 2015 17:05:21 +0200
+
+vdr-plugin-scraper2vdr (0.1.13.git20150813.0808-0yavdr0~trusty) trusty; urgency=medium
+
+  * new usptream snapshot:
+    [15fe925] allow alter/create table
+    [0cebbf1] allow alter/create table
+    [92c48f3] minor changes
+    [2c895f0] added scraper fields to table recordinglist
+    [73d2a17] update table recordinglist for use by epghttpd (maybe even for later
+    replacement of recordings table)
+    [0421839] ported to current version of libhorchi
+
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Thu, 13 Aug 2015 08:30:08 +0200
+
+vdr-plugin-scraper2vdr (0.1.13.git20150326.1549-1yavdr1~trusty) trusty; urgency=medium
+
+  * automatic rebuild
+
+ -- yavdr package builder <release@yavdr.org>  Wed, 05 Aug 2015 21:11:52 +0200
+
+vdr-plugin-scraper2vdr (0.1.13.git20150326.1549-1yavdr1~trusty) trusty; urgency=medium
+
+  * automatic rebuild
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Mon, 25 May 2015 17:45:01 +0200
+
+vdr-plugin-scraper2vdr (0.1.13.git20150326.1549-1yavdr0~trusty) trusty; urgency=medium
+
+  * reworked debian dir
+
+ -- Alexander Grothe <seahawk1986@gmx.de>  Thu, 14 May 2015 19:44:01 +0200
+
+vdr-plugin-scraper2vdr (0.1.13.git20150326.1549-0yavdr1~trusty) trusty; urgency=medium
+
+  * automatic rebuild
+
+ -- yavdr package builder <release@yavdr.org>  Fri, 03 Apr 2015 15:20:11 +0200
+
+vdr-plugin-scraper2vdr (0.1.13.git20150326.1549-0yavdr0~trusty) trusty; urgency=low
+
+  * 28fa7be: fixed memory problem on ecaping of sql string
+
+ -- Frodo <frodo.vdr@gmx.net>  Thu, 26 Mar 2015 16:49:17 +0100
+
+vdr-plugin-scraper2vdr (0.1.13.git20150326.1549-0yavdr0~precise) precise; urgency=low
+
+  * 28fa7be: fixed memory problem on ecaping of sql string
+
+ -- Frodo <frodo.vdr@gmx.net>  Thu, 26 Mar 2015 16:49:05 +0100
+
+vdr-plugin-scraper2vdr (0.1.13.git20150325.1920-0yavdr0~trusty) trusty; urgency=low
+
+  * 45129da: fixed format string handling at call of deleteWhere
+
+ -- Frodo <frodo.vdr@gmx.net>  Wed, 25 Mar 2015 20:20:31 +0100
+
+vdr-plugin-scraper2vdr (0.1.13.git20150325.1920-0yavdr0~precise) precise; urgency=low
+
+  * 45129da: fixed format string handling at call of deleteWhere
+
+ -- Frodo <frodo.vdr@gmx.net>  Wed, 25 Mar 2015 20:20:18 +0100
+
+vdr-plugin-scraper2vdr (0.1.12.git20150310.2216-0yavdr0~trusty) trusty; urgency=low
+
+  * 9e1b14f: removed old DB parser
+
+ -- Frodo <frodo.vdr@gmx.net>  Tue, 10 Mar 2015 23:16:28 +0100
+
+vdr-plugin-scraper2vdr (0.1.12.git20150310.2216-0yavdr0~precise) precise; urgency=low
+
+  * 9e1b14f: removed old DB parser
+
+ -- Frodo <frodo.vdr@gmx.net>  Tue, 10 Mar 2015 23:16:17 +0100
+
+vdr-plugin-scraper2vdr (0.1.11.git20150310.1209-0yavdr0~trusty) trusty; urgency=low
+
+  * 0d65242: add fix poster size
+
+ -- Frodo <frodo.vdr@gmx.net>  Tue, 10 Mar 2015 13:09:16 +0100
+
+vdr-plugin-scraper2vdr (0.1.11.git20150310.1209-0yavdr0~precise) precise; urgency=low
+
+  * 0d65242: add fix poster size
+
+ -- Frodo <frodo.vdr@gmx.net>  Tue, 10 Mar 2015 13:09:05 +0100
+
+vdr-plugin-scraper2vdr (0.1.10.git20150303.0718-0yavdr0~trusty) trusty; urgency=low
+
+  * b00b309: changed setup behavior
+
+ -- Frodo <frodo.vdr@gmx.net>  Tue, 03 Mar 2015 08:18:27 +0100
+
+vdr-plugin-scraper2vdr (0.1.10.git20150303.0718-0yavdr0~precise) precise; urgency=low
+
+  * b00b309: changed setup behavior
+
+ -- Frodo <frodo.vdr@gmx.net>  Tue, 03 Mar 2015 08:18:15 +0100
+
+vdr-plugin-scraper2vdr (0.1.9.git20150228.1736-0yavdr0~trusty) trusty; urgency=low
+
+  * 3b7f29e: minor change
+
+ -- Frodo <frodo.vdr@gmx.net>  Sat, 28 Feb 2015 18:36:34 +0100
+
+vdr-plugin-scraper2vdr (0.1.9.git20150228.1736-0yavdr0~precise) precise; urgency=low
+
+  * 3b7f29e: minor change
+
+ -- Frodo <frodo.vdr@gmx.net>  Sat, 28 Feb 2015 18:36:23 +0100
+
+vdr-plugin-scraper2vdr (0.1.9.git20150228.1611-0yavdr0~trusty) trusty; urgency=low
+
+  * e3725a6: changed history file
+
+ -- Frodo <frodo.vdr@gmx.net>  Sat, 28 Feb 2015 17:11:27 +0100
+
+vdr-plugin-scraper2vdr (0.1.9.git20150228.1611-0yavdr0~precise) precise; urgency=low
+
+  * e3725a6: changed history file
+
+ -- Frodo <frodo.vdr@gmx.net>  Sat, 28 Feb 2015 17:11:16 +0100
+
+vdr-plugin-scraper2vdr (0.1.8.git20150226.1435-0yavdr0~trusty) trusty; urgency=low
+
+  * dc3ef62: minor change
+
+ -- Frodo <frodo.vdr@gmx.net>  Thu, 26 Feb 2015 15:35:26 +0100
+
+vdr-plugin-scraper2vdr (0.1.8.git20150226.1435-0yavdr0~precise) precise; urgency=low
+
+  * dc3ef62: minor change
+
+ -- Frodo <frodo.vdr@gmx.net>  Thu, 26 Feb 2015 15:35:14 +0100
+
+vdr-plugin-scraper2vdr (0.1.8.git20150223.1828-0yavdr0~trusty) trusty; urgency=low
+
+  * 026c7b0: improved backward compatibility (db and settings)
+
+ -- Frodo <frodo.vdr@gmx.net>  Mon, 23 Feb 2015 19:28:08 +0100
+
+vdr-plugin-scraper2vdr (0.1.8.git20150223.1827-0yavdr0~precise) precise; urgency=low
+
+  * 026c7b0: improved backward compatibility (db and settings)
+
+ -- Frodo <frodo.vdr@gmx.net>  Mon, 23 Feb 2015 19:27:58 +0100
+
+vdr-plugin-scraper2vdr (0.1.7.git20150223.1250-0yavdr0~trusty) trusty; urgency=low
+
+  * 8dc6125: added removeField to cDbTableDef
+
+ -- Frodo <frodo.vdr@gmx.net>  Mon, 23 Feb 2015 13:50:12 +0100
+
+vdr-plugin-scraper2vdr (0.1.7.git20150223.1249-0yavdr0~precise) precise; urgency=low
+
+  * 8dc6125: added removeField to cDbTableDef
+
+ -- Frodo <frodo.vdr@gmx.net>  Mon, 23 Feb 2015 13:50:02 +0100
+
+vdr-plugin-scraper2vdr (0.1.7.git20150222.2136-0yavdr0~trusty) trusty; urgency=low
+
+  * 2fd81b2: changed log levels
+
+ -- Frodo <frodo.vdr@gmx.net>  Sun, 22 Feb 2015 22:36:05 +0100
+
+vdr-plugin-scraper2vdr (0.1.7.git20150222.2135-0yavdr0~precise) precise; urgency=low
+
+  * 2fd81b2: changed log levels
+
+ -- Frodo <frodo.vdr@gmx.net>  Sun, 22 Feb 2015 22:35:54 +0100
+
+vdr-plugin-scraper2vdr (1:0.1.7.git20150222.2127-0frodo0~trusty) trusty; urgency=low
+
+  * 2fd81b2: changed log levels
+
+ -- Frodo <frodo.vdr@gmx.net>  Sun, 22 Feb 2015 22:27:03 +0100
+
+vdr-plugin-scraper2vdr (1:0.1.7.git20150222.2126-0frodo0~precise) precise; urgency=low
+
+  * 2fd81b2: changed log levels
+
+ -- Frodo <frodo.vdr@gmx.net>  Sun, 22 Feb 2015 22:26:49 +0100
+
+vdr-plugin-scraper2vdr (1:0.1.7.git20150222.2110-0frodo0~trusty) trusty; urgency=low
+
+  * 2fd81b2: changed log levels
+
+ -- Frodo <frodo.vdr@gmx.net>  Sun, 22 Feb 2015 22:10:08 +0100
+
+vdr-plugin-scraper2vdr (1:0.1.7.git20150222.2109-0frodo0~precise) precise; urgency=low
+
+  * 2fd81b2: changed log levels
+
+ -- Frodo <frodo.vdr@gmx.net>  Sun, 22 Feb 2015 22:09:57 +0100
+
+vdr-plugin-scraper2vdr (0.1.7.git20150222.2105-0frodo0~trusty) trusty; urgency=low
+
+  * 2fd81b2: changed log levels
+
+ -- Frodo <frodo.vdr@gmx.net>  Sun, 22 Feb 2015 22:06:02 +0100
+
