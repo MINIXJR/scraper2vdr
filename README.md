@@ -6,7 +6,7 @@ Dies ist ein Fork von [horchi/scraper2vdr](https://github.com/horchi/scraper2vdr
 
 | Branch | Inhalt | passt zu |
 |---|---|---|
-| `pr/common-recordings` | Seriendaten auch für gemeinsame Aufnahme-Einträge laden; dazu die Debian-Paketdateien aus dem yavdr-PPA und ein Bauskript | epg2vdr und epgd `pr/common-recordings` |
+| `fork/feature/common-recordings` | Seriendaten auch für gemeinsame Aufnahme-Einträge laden; dazu die Debian-Paketdateien aus dem yavdr-PPA und ein Bauskript | epg2vdr und epgd `fork/feature/common-recordings` |
 
 Ohne diese Änderung fehlen bei gemeinsamen Aufnahmeordnern (epg2vdr-Einstellung „automatisch“) auf allen VDRs außer dem, der die Einträge gerade führt, die Seriendaten und Bilder der Aufnahmen, deren Serie nicht auch im EPG steht.
 
