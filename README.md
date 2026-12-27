@@ -4,6 +4,8 @@ Dies ist ein Fork von [horchi/scraper2vdr](https://github.com/horchi/scraper2vdr
 
 ## Branches
 
+`fix/` (Fehlerkorrektur) und `feature/` (neue Funktion) setzen auf dem Stand von horchi auf und lassen sich ohne meine übrigen Änderungen übernehmen. Baut ein Branch auf einem anderen auf, steht das dabei. `fork/fix/` und `fork/feature/` sind für meinen Fork gedacht und brauchen meist weitere Änderungen daraus. Branches mit `pr/` stammen noch aus der Zeit vor diesem Schema.
+
 | Branch | Inhalt | passt zu |
 |---|---|---|
 | `fork/feature/common-recordings` | Seriendaten auch für gemeinsame Aufnahme-Einträge laden; dazu die Debian-Paketdateien aus dem yavdr-PPA und ein Bauskript | epg2vdr und epgd `fork/feature/common-recordings` |
